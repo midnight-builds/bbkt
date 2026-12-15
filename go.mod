@@ -2,7 +2,7 @@ module github.com/zach-snell/bbkt
 
 go 1.26.0
 
-toolchain go1.26.11
+toolchain go1.26.12
 
 require (
 	github.com/charmbracelet/huh v0.8.0
