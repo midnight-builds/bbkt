@@ -6,6 +6,17 @@
 
 A complete command-line interface and Model Context Protocol (MCP) server written in Go that provides programmatic integration with Bitbucket Cloud workspaces and repositories.
 
+> [!NOTE]
+> **This is the midnight-builds fork of [zach-snell/bbkt](https://github.com/zach-snell/bbkt).** `main` here is upstream plus the changes below, each also offered upstream as a pull request:
+>
+> - Pipeline variables when triggering: `--var NAME=value` (CLI) and `variables` (MCP) — [#21](https://github.com/zach-snell/bbkt/pull/21)
+> - Wait for a run to finish: `bbkt pipelines watch` (CLI) and `wait` (MCP) — [#22](https://github.com/zach-snell/bbkt/pull/22)
+> - Pipeline name and creator in `list`/`get` — [#23](https://github.com/zach-snell/bbkt/pull/23)
+> - Trigger a pipeline at a specific commit: `--commit <hash>` — [#24](https://github.com/zach-snell/bbkt/pull/24)
+> - Repository Downloads: `bbkt downloads list|get` — [#25](https://github.com/zach-snell/bbkt/pull/25)
+>
+> Fork releases are tagged `v<upstream>-vars.N`. Get a binary from [this fork's Releases](https://github.com/midnight-builds/bbkt/releases) (check it against `checksums.txt`), or build from source with `git clone https://github.com/midnight-builds/bbkt.git`. The install script and the links below point to upstream and install the upstream release without these changes. `go install` does not work for the fork, because the module path is still `github.com/zach-snell/bbkt`.
+
 <p align="center">
   <img src="demo.gif" alt="bbkt CLI demo" width="700" />
 </p>
